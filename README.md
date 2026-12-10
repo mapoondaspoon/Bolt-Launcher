@@ -1,4 +1,4 @@
-# Bolt Launcher V2
+# Bolt Launcher
 
 Bolt is a small Windows game launcher built with Electron. This folder contains the app source code and the files needed to run or build it.
 
