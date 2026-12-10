@@ -1,0 +1,17 @@
+/* theme: Deep Ocean */
+:root {
+  --ink: #07131a;
+  --deep: #0c2029;
+  --violet: #28c4bb;
+  --violet2: #4777ff;
+  --cyan: #7cf5dc;
+  --spark: #e0ff9b;
+  --text: #effffc;
+  --mute: #8bbab5;
+}
+
+/* A little extra motion for the featured game artwork. */
+#hero:hover .pi {
+  box-shadow: -26px 30px 60px -12px rgba(0, 0, 0, .75),
+    0 0 90px -10px color-mix(in srgb, var(--cyan) 70%, transparent);
+}
