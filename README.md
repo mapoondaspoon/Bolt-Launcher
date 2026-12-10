@@ -122,6 +122,7 @@ Two buttons sit in the top bar, left of the dice. Click an empty one to set it u
 For safety Bolt does not open `javascript:`, `data:` or `file:` links.
 
 ## Controller mode
+<img width="1919" height="1078" alt="Screenshot 2026-12-10 025204" src="https://github.com/user-attachments/assets/b4f80153-0a69-4c38-a101-a3bfc3f9e4e2" />
 
 Plug in or pair a controller and press any button. A **Controller connected** pop-up appears in the corner. Click it, press **RB** (**R1** on PlayStation pads), press `Ctrl+Shift+C`, or use the `Ctrl+P` palette to open Controller mode. It is a full-screen 3D carousel of your games with a blurred backdrop that follows the focused cover. Covers slide with spring physics and tilt slightly with the motion, so quick or held scrolling stays smooth.
 
