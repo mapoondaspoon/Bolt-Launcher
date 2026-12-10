@@ -12,6 +12,19 @@ Bolt is a small Windows game launcher built with Electron. This folder contains 
 
 You can also double-click `RUN-BOLT.bat` after installing dependencies. To build Windows installers, run `npm run dist` or double-click `BUILD-EXE.bat`. The installer and portable build are written to the `dist` folder.
 
+<img width="1919" height="1078" alt="preview" src="https://github.com/user-attachments/assets/d92b0520-91f3-46ae-aac9-6ea5b4ac17c0" />
+
+
+
+
+
+
+
+
+
+
+
+
 ## Add and launch games
 
 - Choose **+ Add games** to select `.exe`, `.lnk`, or `.bat` game launchers.
